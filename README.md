@@ -3,6 +3,10 @@
 
 A Streamlit research prototype for exploring how binary prediction scores perform across demographic groups. It validates an uploaded patient-style CSV, calculates overall and subgroup metrics, compares fairness gaps, displays charts and findings, and creates a downloadable PDF report for the completed audit.
 
+## Project Timeline
+
+The initial research prototype was developed on November 3, 2026. This repository represents a subsequent public release of the existing prototype. The repository publication date does not reflect the original development date.
+
 > **Research demonstration only.** The bundled example data is synthetic; uploaded files are analyzed as provided. This application is not a clinical tool, does not provide diagnoses, and is not a validated fairness assessment. Results are not clinical evidence and make no HIPAA, FDA, or other regulatory compliance claim.
 
 ## What the application does
